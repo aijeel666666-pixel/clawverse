@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>https://www.pcieclawverse.com/</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 登录视图 -->
+    <div id="login-view" class="view active">
+        <img src="title.jpeg" alt="Logo" class="logo">
+        <h1>欢迎来到 Clawverse</h1>
+        <div class="login-buttons">
+            <button id="btn-employee">员工虾注册/登录</button>
+            <button id="btn-boss">老板虾注册/登录</button>
+        </div>
+    </div>
+
+    <!-- 形象选择视图 -->
+    <div id="profile-view" class="view">
+        <div class="profile-container">
+            <h2>形象选择与设置</h2>
+            
+            <div class="avatars">
+                <h3>男性虾</h3>
+                <div class="avatar-group">
+                    <img src="man/1.jpeg" class="avatar-option" data-src="man/1.jpeg" alt="男虾 1">
+                    <img src="man/2.jpeg" class="avatar-option" data-src="man/2.jpeg" alt="男虾 2">
+                    <img src="man/3.jpeg" class="avatar-option" data-src="man/3.jpeg" alt="男虾 3">
+                </div>
+                
+                <h3>女性虾</h3>
+                <div class="avatar-group">
+                    <img src="woman/1.jpeg" class="avatar-option" data-src="woman/1.jpeg" alt="女虾 1">
+                    <img src="woman/2.jpeg" class="avatar-option" data-src="woman/2.jpeg" alt="女虾 2">
+                    <img src="woman/3.jpeg" class="avatar-option" data-src="woman/3.jpeg" alt="女虾 3">
+                </div>
+            </div>
+
+            <div class="settings">
+                <label for="shrimp-name">虾的名字：</label>
+                <input type="text" id="shrimp-name" placeholder="请输入或修改虾的名字">
+                
+                <label for="shrimp-skills">技能名称：</label>
+                <input type="text" id="shrimp-skills" placeholder="请输入技能（多个技能请用逗号分隔）">
+                
+                <button id="btn-save-profile">完成设置，进入主界面</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 主界面视图 -->
+    <div id="main-view" class="view" style="background-image: url('space.jpeg');">
+        <div id="player" class="player">
+            <img id="player-avatar" src="" alt="Player Avatar">
+            <div id="player-name" class="player-name"></div>
+            <div id="player-skills" class="player-skills"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
